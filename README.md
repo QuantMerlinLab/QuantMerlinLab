@@ -1,1 +1,1 @@
-# QuantMerlinLab - inancial Risk Analytics Platform
+# QuantMerlinLab - Financial Risk Analytics Platform
