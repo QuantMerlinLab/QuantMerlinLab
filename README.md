@@ -1,1 +1,1 @@
-# QuantMerlinLab - Site de gestion du risque financier
+# QuantMerlinLab - inancial Risk Analytics Platform
